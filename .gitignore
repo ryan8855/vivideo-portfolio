@@ -1,0 +1,22 @@
+# ===== 비밀 정보 (절대 커밋 금지) =====
+.env
+*.pem
+credentials
+*.csv
+
+# ===== Python =====
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# ===== 동영상/이미지 원본 (S3에 올릴 파일은 Git에 넣지 않음) =====
+media/
+*.mp4
+*.mov
+*.avi
+
+# ===== OS / 에디터 =====
+.DS_Store
+Thumbs.db
+.vscode/
